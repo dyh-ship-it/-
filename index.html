@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>姑苏行记 - 我的苏州个人博客</title>
+    <!-- 引入外部CSS文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 头部横幅 -->
+    <header>
+        <div class="header-mask">
+            <h1 class="header-title">姑苏行记</h1>
+            <p class="header-subtitle">一半烟火，一半诗意</p >
+        </div>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav>
+        <ul class="nav-list">
+            <li class="nav-item"><a href=" ">景点推荐</a ></li>
+            <li class="nav-item"><a href="#food">苏式美食</a ></li>
+            <li class="nav-item"><a href="#message">留言板</a ></li>
+        </ul>
+    </nav>
+
+    <!-- 内容容器 -->
+    <div class="container">
+        <!-- 博客主体 -->
+        <div class="main-content">
+            <!-- 景点推荐 -->
+            <section id="scenic">
+                <h2 class="section-title">苏州必打卡景点</h2>
+                <div class="card-list">
+                    <div class="card">
+                        < img src="https://img2.baidu.com/it/u=987654321,0&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=400" alt="拙政园" class="card-img">
+                        <div class="card-content">
+                            <h3 class="card-title">拙政园</h3>
+                            <p class="card-desc">中国四大名园之一，始建于明代，以水为中心，山水萦绕，厅榭精美，花木繁茂，充满诗情画意。</p >
+                        </div>
+                    </div>
+                    <div class="card">
+                        < img src="https://img3.baidu.com/it/u=1122334455,0&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=400" alt="平江路" class="card-img">
+                        <div class="card-content">
+                            <h3 class="card-title">平江路</h3>
+                            <p class="card-desc">苏州古城保存最完整的古街巷，小桥流水人家，青石板路搭配白墙黛瓦，满是江南水乡的温婉。</p >
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 美食介绍 -->
+            <section id="food" style="margin-top: 40px;">
+                <h2 class="section-title">苏式美食清单</h2>
+                <div class="card-list">
+                    <div class="card">
+                        < img src="https://img4.baidu.com/it/u=5566778899,0&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=400" alt="松鼠桂鱼" class="card-img">
+                        <div class="card-content">
+                            <h3 class="card-title">松鼠桂鱼</h3>
+                            <p class="card-desc">苏帮菜代表作，外脆里嫩，酸甜适口，因出锅后形似松鼠而得名，是宴席上的压轴菜。</p >
+                        </div>
+                    </div>
+                    <div class="card">
+                        < img src="https://img5.baidu.com/it/u=9988776655,0&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=400" alt="蟹黄汤包" class="card-img">
+                        <div class="card-content">
+                            <h3 class="card-title">蟹黄汤包</h3>
+                            <p class="card-desc">皮薄如纸，汤汁充盈，轻轻咬开一个小口，鲜美的汤汁瞬间迸发，搭配香醋食用风味更佳。</p >
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 留言板 -->
+            <section id="message" class="message-board">
+                <h2 class="section-title">留言板</h2>
+                <textarea id="message-input" placeholder="分享你的苏州旅行故事..."></textarea>
+                <button id="send-btn">发送留言</button>
+                <div class="message-list" id="message-list"></div>
+            </section>
+        </div>
+
+        <!-- 侧边栏 -->
+        <div class="sidebar">
+            <div class="sidebar-card author-info">
+                < img src="https://img6.baidu.com/it/u=1234554321,0&fm=253&fmt=auto&app=138&f=JPEG?w=200&h=200" alt="博主头像" class="author-avatar">
+                <h3>博主：姑苏客</h3>
+                <p style="margin-top: 10px; color: #666;">一个热爱江南的旅人，分享苏州的美景与美食。</p >
+            </div>
+            <div class="sidebar-card">
+                <h3 style="margin-bottom: 15px; color: #2c3e50;">热门标签</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                    <span style="background-color: #f1f1f1; padding: 4px 8px; border-radius: 4px;">#拙政园</span>
+                    <span style="background-color: #f1f1f1; padding: 4px 8px; border-radius: 4px;">#平江路</span>
+                    <span style="background-color: #f1f1f1; padding: 4px 8px; border-radius: 4px;">#苏帮菜</span>
+                    <span style="background-color: #f1f1f1; padding: 4px 8px; border-radius: 4px;">#江南水乡</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>姑苏行记 &copy; 2025 版权所有 | 一半烟火，一半诗意</p >
+    </footer>
+
+    <!-- 引入外部JS文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
